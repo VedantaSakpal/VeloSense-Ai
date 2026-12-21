@@ -77,3 +77,9 @@ Desktop.ini
 # ml/data/*.csv
 # ml/artifacts/*
 # !ml/artifacts/.gitkeep
+
+# Machine Learning model artifacts
+ml/artifacts/*.pkl
+
+# Generated ML reports
+ml/reports/
